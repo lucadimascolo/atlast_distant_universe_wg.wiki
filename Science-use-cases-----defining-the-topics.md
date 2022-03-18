@@ -16,8 +16,8 @@ Here is a list of the science use cases from the initial call:
 
 * Bringing light to elusive galaxy clusters
 
-Resolved rSZ temperature profiles
+* Resolved rSZ temperature profiles
 
-The hidden circumgalactic medium of galaxies
+* The hidden circumgalactic medium of galaxies
 
 
