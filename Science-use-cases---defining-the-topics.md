@@ -1,20 +1,20 @@
 Here is a list of the science use cases from the initial call:
 
-A redshift survey of the early Universe
+* A redshift survey of the early Universe
 
-Cold gas in the Epoch of Reionization
+* Cold gas in the Epoch of Reionization
 
-Searching and characterizing the molecular absorbers in the Universe
+* Searching and characterizing the molecular absorbers in the Universe
 
-SMG environment & clustering
+* SMG environment & clustering
 
-Dust in star-forming galaxies
+* Dust in star-forming galaxies
 
-Variability of accretion onto the most massive black holes
+* Variability of accretion onto the most massive black holes
 
-Line intensity mapping survey
+* Line intensity mapping survey
 
-Bringing light to elusive galaxy clusters
+* Bringing light to elusive galaxy clusters
 
 Resolved rSZ temperature profiles
 
