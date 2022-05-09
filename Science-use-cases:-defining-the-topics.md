@@ -1,3 +1,11 @@
+Suggested divisions of science cases:
+
+Galaxies
+
+Clusters
+
+
+
 Here is a list of the science use cases from the initial call:
 
 * A redshift survey of the early Universe
