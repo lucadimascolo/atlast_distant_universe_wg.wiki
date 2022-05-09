@@ -1,8 +1,8 @@
 Suggested divisions of science cases:
 
-[Galaxies](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Galaxies)
+###[Galaxies](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Galaxies)
 
-[Clusters](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Clusters)
+###[Clusters](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Clusters)
 
 
 Aim: to provide an in-depth analysis of
