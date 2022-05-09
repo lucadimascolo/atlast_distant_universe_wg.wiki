@@ -1,4 +1,4 @@
--Key use cases within the Galaxies topic:    
+* Key use cases within the Galaxies topic:    
     - redshift survey (submm SDSS):
         - targets: C+ and CO,
         - specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3 %
