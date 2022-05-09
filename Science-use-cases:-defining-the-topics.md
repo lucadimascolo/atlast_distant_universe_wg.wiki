@@ -2,11 +2,18 @@ Suggested divisions of science cases:
 
 [Galaxies](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Galaxies)
 
-Clusters
+[Clusters](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Clusters)
 
 
+Aim: to provide an in-depth analysis of
+- Why the science goals are important
+- What the detailed requirements are to meet those goals
+- What compromises are acceptable, and conversely, not acceptable
+- How long such observations will take, using the sensitivity calculator when available
+- What types of generalized instruments are required
 
-Here is a list of the science use cases from the initial call:
+
+For reference, here is a list of the science use cases from the initial call:
 
 * A redshift survey of the early Universe
 
@@ -27,20 +34,3 @@ Here is a list of the science use cases from the initial call:
 * Resolved rSZ temperature profiles
 
 * The hidden circumgalactic medium of galaxies
-
-
-#suggestion of the subgroups and summaries
-
-In-depth analysis of:
-- Why the science goals are important
-- What the detailed requirements are to meet those goals
-- What compromises are acceptable, and conversely, not acceptable
-- How long such observations will take, using the sensitivity calculator when available
-- What types of generalized instruments are required
-
-
--- in the following, "what needs to be defined" is Minju's personal opinion for now, so freely edit or add more
-
-
-
-
