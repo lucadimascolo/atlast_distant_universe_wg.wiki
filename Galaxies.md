@@ -1,9 +1,9 @@
-* Key use cases within the Galaxies topic:    
-    - redshift survey (submm SDSS):
+# Key use cases within the Galaxies topic:    
+- redshift survey (submm SDSS):
         - targets: C+ and CO,
         - specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3 %
         - what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy coming from? redshift range? (only says z>1)
-    - cold gas/dust content
+- cold gas/dust content
         - targets :
             - [1] C+ and O++ in the EoR (luminosity function, power spectrum, and kinematics -- meaning, requiring the IFU?)
             - [2] dust SED (at least three bands, high-frequency bands needed to constrain Tdust at +/- 5K)
@@ -15,7 +15,7 @@
             - [1] comparison with current constraints that could be obtained from ALMA, requiring angular resolution is 3"-9" but then kinematics cannot be done?
             - [2] single dish constraints from Herschel, JCMT, and what can be improved by having more
 
-    - absorbers
+- absorbers
         - targets: molecular/atomic absorbers as a probe of CGM?
         - specification : high resolution spectroscopy  (~1 km/s), wide band, multiplexing
         - what needs to be defined: required sensitivity to detect, targeting redshift range, what kind of absorbers?
