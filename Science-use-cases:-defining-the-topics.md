@@ -1,9 +1,10 @@
 Suggested divisions of science cases:
 
 ### [Galaxies](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Galaxies)
+This includes large-scale surveys, as well as targeted projects, and studies of galaxies in the cosmological context
 
 ### [Clusters](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Clusters)
-
+This includes studies of clusters and the SZ effect
 
 Aim: to provide an in-depth analysis of
 - Why the science goals are important
