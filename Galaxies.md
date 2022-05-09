@@ -32,3 +32,15 @@
         - specification : 100-230 GHz, normal bandwidth (~16 GHz), 6-15", 0.2 mJy, flux calibration <10%
     - absorbers (QSO/AGN sightlines, see above)
     - circumgalactic medium (see above)
+
+- Galaxies in cosmological context/cosmology
+    - clustering
+        - targets: CO lines for SMGs..? (only?), main target z~1-4.5 (but fine-structure lines are also mentioned), down to ~1e9 Msun with SFR~5 Msun/yr at z~2
+        - specification : requiring B3 & B4, wide band, resolution <50 km/s, resolution <1", multiplexing, 10 uJy/beam (over >100 km/s), 10-50% flux calibration uncertainty?, wide area
+        - what needs to be defined: what can be really improved by having a lot more 'environment' constraints
+    - line intensity mapping (LIM)
+        - targets: C+, CO line intensity mapping
+        - specification: > 163 GHz for C+ (1<z<10), lower bands for CO at z<2.8; main redshift range 2<z<8, >300 km/s, IFU (Bryan+16; need to check), wide area
+        - what needs to be defined: quantitative LIM expectations, the exact synergies with other telescopes including Euclid, DESI or LSST, CMB experiments,  as well as upcoming facilities including CCAT-prime
+    - redshift survey (see above)
+    - CGM (see above)
