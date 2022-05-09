@@ -1,5 +1,6 @@
 ## Key use cases within the Galaxies topic:    
 - redshift survey (submm SDSS):
+
         - targets: C+ and CO,
         - specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3
         - what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy coming from? redshift range? (only says z>1)
