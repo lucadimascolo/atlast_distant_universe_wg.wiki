@@ -2,6 +2,8 @@
 
 Here you can find links to the ongoing work developing the science case study for the Distant Universe & Cosmology science goals for AtLAST.
 
+[List of collaborators](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Collaborators/) (please add your name!)
+
 ## Aims of the working group
 
 To provide an in-depth analysis of:
