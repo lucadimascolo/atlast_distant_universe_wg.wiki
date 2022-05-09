@@ -1,6 +1,6 @@
 Suggested divisions of science cases:
 
-Galaxies
+[Galaxies](https://github.com/jtr6/atlast_distant_universe_wg/wiki/Galaxies)
 
 Clusters
 
