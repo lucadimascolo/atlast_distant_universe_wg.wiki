@@ -3,7 +3,8 @@
         - targets: C+ and CO,
         - specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3
         - what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy coming from? redshift range? (only says z>1)
-- cold gas/dust content %
+
+- cold gas/dust content
         - targets :
             - [1] C+ and O++ in the EoR (luminosity function, power spectrum, and kinematics -- meaning, requiring the IFU?)
             - [2] dust SED (at least three bands, high-frequency bands needed to constrain Tdust at +/- 5K)
