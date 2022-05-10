@@ -35,7 +35,7 @@
 
 - Galaxies in cosmological context/cosmology
     - clustering
-        - targets: CO lines for SMGs..? (only?), main target z~1-4.5 (but fine-structure lines are also mentioned), down to ~1e9 Msun with SFR~5 Msun/yr at z~2
+        - targets: CO lines for SMGs..? (only?), main target z\~1-4.5 (but fine-structure lines are also mentioned), down to \~1e9 Msun with SFR\~5 Msun/yr at z\~2
         - specification : requiring B3 & B4, wide band, resolution <50 km/s, resolution <1", multiplexing, 10 uJy/beam (over >100 km/s), 10-50% flux calibration uncertainty?, wide area
         - what needs to be defined: what can be really improved by having a lot more 'environment' constraints
     - line intensity mapping (LIM)
