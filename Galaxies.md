@@ -23,16 +23,16 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 
 </details>
 
-***
-
+    
 
 ### Cold gas/dust content
-    - targets :
-        - [1] C+ and O++ in the EoR (luminosity function, power spectrum, and kinematics -- meaning, requiring the IFU?)
-        - [2] dust SED (at least three bands, high-frequency bands needed to constrain Tdust at +/- 5K)
-    - specification :
-        - [1] large field of view, nu > 163 GHz, rms ~ 0.1 mJy/beam (over 100-300 km/s, aiming for Mstar ~ 1e9.5 Msun  at z=6-10, flux calibration at 5-10 %
-        - [2] large field of view, nu > 163 GHz, rms ~ 0.02 mJy/beam for Band 6 (for LIR ~ 3e11 Msun, or Mstar ~ 1e10 Msun at z=2-8)
+
+#### Targets & specification:
+* [1] C+ and O++ in the EoR (luminosity function, power spectrum, and kinematics -- meaning, requiring the IFU?)
+* [2] dust SED (at least three bands, high-frequency bands needed to constrain Tdust at +/- 5K)
+* specification :
+* [1] large field of view, nu > 163 GHz, rms ~ 0.1 mJy/beam (over 100-300 km/s, aiming for Mstar ~ 1e9.5 Msun  at z=6-10, flux calibration at 5-10 %
+* [2] large field of view, nu > 163 GHz, rms ~ 0.02 mJy/beam for Band 6 (for LIR ~ 3e11 Msun, or Mstar ~ 1e10 Msun at z=2-8)
 
 #### what needs to be defined/understood :
         - [1] comparison with current constraints that could be obtained from ALMA, requiring angular resolution is 3"-9" but then kinematics cannot be done?
