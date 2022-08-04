@@ -23,7 +23,7 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 
 </details>
 
-    
+**
 
 ### Cold gas/dust content
 
@@ -35,8 +35,8 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 * [2] large field of view, nu > 163 GHz, rms ~ 0.02 mJy/beam for Band 6 (for LIR ~ 3e11 Msun, or Mstar ~ 1e10 Msun at z=2-8)
 
 #### what needs to be defined/understood :
-        - [1] comparison with current constraints that could be obtained from ALMA, requiring angular resolution is 3"-9" but then kinematics cannot be done?
-        - [2] single dish constraints from Herschel, JCMT, and what can be improved by having more
+* [1] comparison with current constraints that could be obtained from ALMA, requiring angular resolution is 3"-9" but then kinematics cannot be done?
+* [2] single dish constraints from Herschel, JCMT, and what can be improved by having more
 
 <details>
 <summary>Details</summary>
