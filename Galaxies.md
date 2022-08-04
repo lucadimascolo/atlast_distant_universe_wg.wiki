@@ -43,39 +43,60 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 
 </details>
 
-- **Absorbers**
-    - targets: molecular/atomic absorbers as a probe of CGM?
-    - specification : high resolution spectroscopy  (~1 km/s), wide band, multiplexing
-    - what needs to be defined: required sensitivity to detect, targeting redshift range, what kind of absorbers?
+
+***
+
+### Absorbers
+
+#### Targets & specifications
+* targets: molecular/atomic absorbers as a probe of CGM?
+* specification : high resolution spectroscopy  (~1 km/s), wide band, multiplexing
+
+#### What needs to be defined
+* required sensitivity to detect
+* targeting redshift range
+* what kind of absorbers?
 
 <details>
 <summary>Details</summary>
 
 </details>
 
+***
 
-- **Circumgalactic medium**
-    - targets : 'cold' CGM; CO(J=1,2,3), [CI], C+, [OI], N+
-    - specification: sensitivity strictly depends on the target, 4-8 GHz bandwidth for continuum subtraction, ~10-50 km/s, heterodyne/IFU, multiplexing
-    - what needs to be defined: simulations for high-z?...; how/what kind of the constraints could be connected to a better understanding of galaxy evolution, and sensitivity?
+### Circumgalactic medium
+
+- targets : 'cold' CGM; CO(J=1,2,3), [CI], C+, [OI], N+
+- specification: sensitivity strictly depends on the target, 4-8 GHz bandwidth for continuum subtraction, ~10-50 km/s, heterodyne/IFU, multiplexing
+
+#### What needs to be defined:
+* simulations for high-z?...; 
+* how/what kind of the constraints could be connected to a better understanding of galaxy evolution
+* required sensitivity?
+
 <details>
 <summary>Details</summary>
 
 </details>
 
-- **AGN**
-    - variability
-        - targets: monitoring ~ 200 brightest BCGs at 100 GHz at 2-3 month cadence > 5 years, potentially absorbers, SZ as well
-        - specification : 100-230 GHz, normal bandwidth (~16 GHz), 6-15", 0.2 mJy, flux calibration <10%
-    - absorbers (QSO/AGN sightlines, see above)
-    - circumgalactic medium (see above)
+***
+
+### AGN
+- variability
+    - targets: monitoring ~ 200 brightest BCGs at 100 GHz at 2-3 month cadence > 5 years, potentially absorbers, SZ as well
+    - specification : 100-230 GHz, normal bandwidth (~16 GHz), 6-15", 0.2 mJy, flux calibration <10%
+- absorbers (QSO/AGN sightlines, see above)
+- circumgalactic medium (see above)
+
 <details>
 <summary>Details</summary>
 
 </details>
 
-- **Galaxies in cosmological context/cosmology**
-    - **Clustering**
+***
+
+### Galaxies in cosmological context/cosmology
+- **Clustering**
         - targets: CO lines for SMGs..? (only?), main target z\~1-4.5 (but fine-structure lines are also mentioned), down to \~1e9 Msun with SFR\~5 Msun/yr at z\~2
         - specification : requiring B3 & B4, wide band, resolution <50 km/s, resolution <1", multiplexing, 10 uJy/beam (over >100 km/s), 10-50% flux calibration uncertainty?, wide area
         - what needs to be defined: what can be really improved by having a lot more 'environment' constraints
