@@ -23,7 +23,7 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 
 </details>
 
-**
+***
 
 ### Cold gas/dust content
 
