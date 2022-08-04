@@ -1,11 +1,17 @@
 ## Key use cases within the Galaxies topic: 
    
 ### Redshift survey (submm SDSS):
-    * targets: C+ and CO,
-    * specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3
-    * what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy sensitivity requirement coming from? redshift range? (only says z>1), details of line strengths across redshift range & main science objectives from such a redshift survey.
+* targets: C+ and CO,
+* specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3
 
-Notes:
+#### What still needs to be defined
+* comparison with upcoming facilities in optical/NIR
+* where is the 10 uJy sensitivity requirement coming from? 
+* redshift range? (only says z>1)
+* details of line strengths across redshift range
+* main science objectives from such a redshift survey
+
+#### Notes:
 
 This seems like a good "umbrella" case for several other more specific science cases. A redshift survey in and of itself is not a key science objective; we need to define the specific science questions that it could answer and use those to constrain the requirements.
 
