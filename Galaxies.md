@@ -1,4 +1,4 @@
-## Key use cases within the Galaxies topic: 
+# Key use cases within the Galaxies topic: 
    
 ### Redshift survey (submm SDSS):
 * targets: C+ and CO,
@@ -17,20 +17,24 @@ This seems like a good "umbrella" case for several other more specific science c
 
 <details>
 <summary>Details</summary>
+
 The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imaging survey coupled with a dedicated spectroscopic component; over nearly two decades it has enabled a remarkably diverse range of science and has a continuing legacy with on-going projects. We argue that a `sub-mm SDSS' using a 50-m-class single-dish sub-mm telescope would be a similarly powerful and unique tool for galaxy evolution and fundamental cosmology studies. Accessing the sub-mm sky is essential for two reasons: (i) probing rest-frame frequencies close to the peak of the thermal dust emission to obtain accurate estimates of the total $L_{IR}$ and dust temperature; and (ii) targeting the key diagnostic FIR lines across all redshifts, from the peak epoch of galaxy formation at $z\approx1$--2 to earlier times (e.g., [CII] is observed at 474 $\mu$ m at $z=2$). We envision a simple, but highly versatile large-area blind imaging and spectroscopic survey with strong legacy value in and of itself and with a high degree of complementarity to existing and future projects such as Large Synoptic Survey Telescope (LSST), Euclid, WFIRST, SPHEREx, Athena and Square Kilometer Array (SKA) surveys.
 
 
 </details>
 
+***
 
-- **Cold gas/dust content**
+
+### Cold gas/dust content
     - targets :
         - [1] C+ and O++ in the EoR (luminosity function, power spectrum, and kinematics -- meaning, requiring the IFU?)
         - [2] dust SED (at least three bands, high-frequency bands needed to constrain Tdust at +/- 5K)
     - specification :
         - [1] large field of view, nu > 163 GHz, rms ~ 0.1 mJy/beam (over 100-300 km/s, aiming for Mstar ~ 1e9.5 Msun  at z=6-10, flux calibration at 5-10 %
         - [2] large field of view, nu > 163 GHz, rms ~ 0.02 mJy/beam for Band 6 (for LIR ~ 3e11 Msun, or Mstar ~ 1e10 Msun at z=2-8)
-    - what needs to be defined/understood :
+
+#### what needs to be defined/understood :
         - [1] comparison with current constraints that could be obtained from ALMA, requiring angular resolution is 3"-9" but then kinematics cannot be done?
         - [2] single dish constraints from Herschel, JCMT, and what can be improved by having more
 
