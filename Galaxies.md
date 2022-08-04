@@ -3,11 +3,17 @@
 - **Redshift survey (submm SDSS)**:
     - targets: C+ and CO,
     - specification: 50-100 km/s resolution, fast survey mode, RMS ~ 10uJy, multiplexing, large bandwidth (>8GHz), flux calibration at 1-3
-    - what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy coming from? redshift range? (only says z>1)
+    - what needs to be defined: comparison with upcoming facilities in optical/NIR, where is the 10 uJy sensitivity requirement coming from? redshift range? (only says z>1), details of line strengths across redshift range & main science objectives from such a redshift survey.
+
+Notes:
+
+This seems like a good "umbrella" case for several other more specific science cases. A redshift survey in and of itself is not a key science objective; we need to define the specific science questions that it could answer and use those to constrain the requirements.
 
 <details>
 <summary>Details</summary>
-test
+_The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imaging survey coupled with a dedicated spectroscopic component; over nearly two decades it has enabled a remarkably diverse range of science and has a continuing legacy with on-going projects. We argue that a `sub-mm SDSS' using a 50-m-class single-dish sub-mm telescope would be a similarly powerful and unique tool for galaxy evolution and fundamental cosmology studies. Accessing the sub-mm sky is essential for two reasons: (i) probing rest-frame frequencies close to the peak of the thermal dust emission to obtain accurate estimates of the total $L_{\rm IR}$ and dust temperature; and (ii) targeting the key diagnostic FIR lines across all redshifts, from the peak epoch of galaxy formation at $z\approx1$--$ to earlier times (e.g.,\ [C~{\sc ii}] is observed at 474\,$\mu$m at $z=2$). We envision a simple, but highly versatile large-area blind imaging and spectroscopic survey with strong legacy value in and of itself and with a high degree of complementarity to existing and future projects such as Large Synoptic Survey Telescope (LSST), {\it Euclid}, {\it WFIRST}, {\it SPHEREx}, {\it Athena} and Square Kilometer Array (SKA) surveys.  _
+
+
 </details>
 
 
