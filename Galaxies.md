@@ -60,6 +60,10 @@ The Sloan Digital Sky Survey (SDSS) has demonstrated the power of a large imagin
 <details>
 <summary>Details</summary>
 
+The baseline design of the survey is to first conduct a multi-band continuum survey over 1000 square degrees in order to uncover over 1-10 million submillimeter sources. These sources will be used as the parent sample where we draw about 0.1-1 million of the brightest and the most compact for follow-up spectroscopic observations, ideally with multi-object spectrograph that has a spectral resolution of 105-106 and covers as wide of a spectral range as possible.
+
+With a multi-object spectrograph that offers sufficiently high spectral resolution, we plan to first conduct a uniform search of molecular absorbers, which allows us to construct molecular hydrogen column density function. Like the SDSS, the AtLAST survey that covers a wide spectral range will also allow us to achieve a number of science goals, including detection of a school of molecular species in absorption, including isotopes which are very challenging to be detected in emission, which allows  comparison of the isotope ratios from local galaxies up to high redshifts. In addition, using molecular lines with multiple transitions in absorption a percent level estimate of the Cosmic Microwave Background (CMB) temperature can be derived. Perhaps most importantly, by directly measuring the abundances on species such as neutral Carbon and CO, it is possible to constrain the abundance ratios of both species to molecular hydrogen, which are one of the major uncertainties in emission line studies when converting the observed intensity to gas masses (e.g., the $\alpha_{CO}$ conversion factor).
+
 </details>
 
 ***
