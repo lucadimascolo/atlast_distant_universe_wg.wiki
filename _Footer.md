@@ -1,1 +1,1 @@
-![](https://www.atlast.uio.no/vrtx/decorating/resources/images/atlast-banner-foreground.png)
+![](https://www.atlast.uio.no/images/atlast_anim_square_720_once.gif)
