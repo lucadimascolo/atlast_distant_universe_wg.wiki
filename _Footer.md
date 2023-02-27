@@ -1,1 +1,1 @@
-![](https://www.atlast.uio.no/images/atlast_anim_square_720_once.gif)
+<img src="https://www.atlast.uio.no/images/atlast_anim_square_720_once.gif" width="360">
