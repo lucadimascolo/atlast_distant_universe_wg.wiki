@@ -1,6 +1,8 @@
-### Working group coordinators:
-Joanna Ramasawmy, UK Astronomy Technology centre @jtr6
+### Working group coordinators
 
-Minju Lee, Cosmic Dawn Center(DAWN)/DTU space @mjastro
+**Minju Lee**<br>Cosmic Dawn Center(DAWN)/DTU space<br>`@mjastro`
+
+**Luca Di Mascolo**<br>Università degli Studi di Trieste<br>`@lucadimascolo`
 
 ### Collaborators
+...
