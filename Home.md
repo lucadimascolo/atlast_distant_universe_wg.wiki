@@ -21,7 +21,15 @@ Feel free to edit the table if you think your name is misplaced or, simply, if y
 | Manuel Aravena <br /> José Luis Bernal <br /> Chian-Chou Chen <br /> Thomas Cornish <br /> Elisabete da Cunha <br /> Jim Geach <br /> Ely Kovetz <br /> Luca Lamagna  <br /> Minju Lee <br /> Chris Lovell <br /> Gergo Popping <br /> Francesca Rizzo <br /> Paola Severgnini <br /> Cristian Vignali <br /> Julie Wardlow | Paola Andreani <br /> Manuel Aravena <br /> Manuela Bischetti <br /> Claudia Cicone <br /> Michele Ginolfi <br /> Thomas Greve <br /> Minju Lee <br /> Gergo Popping <br /> Matus Rybak <br /> Laura Sommovigo <br /> Julie Wardlow <br /><br /><br /><br />| Paola Andreani  <br /> Stefano Andreon  <br /> Claudia Cicone  <br /> Luca Di Mascolo  <br /> Stefano Ettori  <br /> Luca Lamagna  <br /> Tony Mroczkowski  <br /> Yvette Perrott  <br /> Francesca Rizzo <br /><br /><br /><br /><br /><br />| Matus Rybak <br />Yvette Perrott <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />  |
 
 ###
-Link to the Overleaf template: https://www.overleaf.com/read/sncxpdbbbyyp
+
+* Link to the Overleaf template for each science case **to work on** :
+
+  - Redshift survey: https://www.overleaf.com/6191672564sbhqmxjjjfwf
+  - Dust+CGM: https://www.overleaf.com/1175683164crhyycbhdwgw
+  - SZ: https://www.overleaf.com/3725243639ndsgrgxfkvpk
+
+* Original empty template: https://www.overleaf.com/read/sncxpdbbbyyp
+
 
 ## Preliminary notes on the science cases
 
